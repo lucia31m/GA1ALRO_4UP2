@@ -1,0 +1,39 @@
+<!--TARJETAS GRAFICAS-->
+
+<Tarjetas>
+    <tarjeta>
+      <fabricante>Nvidia</fabricante>
+      <modelo>ASUS TUF Gaming GeForce RTX 5090</modelo>
+      <memoriaRAM>32 GB</memoriaRAM>
+      <ResolucionMaxima>4K</ResolucionMaxima>
+      <PuertosConexion>3 salidas DisplayPort 2.1b y 2 salidas HDMI 2.1b</PuertosConexion>
+    </tarjeta>
+    <tarjeta>
+      <fabricante>AMD</fabricante>
+      <modelo>AMD Radeon RX 9060 XT</modelo>
+      <memoriaRAM>16 GB </memoriaRAM>
+      <ResolucionMaxima>7680 × 4320 píxeles (8K Ultra HD)</ResolucionMaxima>
+      <PuertosConexion>2 puertos DisplayPort y 1 puerto HDMI.</PuertosConexion>
+    </tarjeta>
+    <tarjeta>
+      <fabricante>NVIDIA</fabricante>
+      <modelo>GeForce RTX 5070</modelo>
+      <memoriaRAM>12 GB </memoriaRAM>
+      <ResolucionMaxima>8K (7680 x 4320 píxeles)</ResolucionMaxima>
+      <PuertosConexion>1 puerto HDMI 2.1b y 3 puertos DisplayPort 2.1b como salidas de video</PuertosConexion>
+    </tarjeta>
+     <tarjeta>
+      <fabricante>AMD </fabricante>
+      <modelo>Radeon RX 9070 XT</modelo>
+      <memoriaRAM>16 GB </memoriaRAM>
+      <ResolucionMaxima>7680 x 4320 píxeles</ResolucionMaxima>
+      <PuertosConexion>3 puertos DisplayPort 2.1a y 1 o 2 puertos HDMI 2.1b</PuertosConexion>
+    </tarjeta>
+    <tarjeta>
+      <fabricante>NVIDIA </fabricante>
+      <modelo> GeForce RTX 5090</modelo>
+      <memoriaRAM>32 GB  </memoriaRAM>
+      <ResolucionMaxima>7680 x 4320 píxeles</ResolucionMaxima>
+      <PuertosConexion>tres puertos DisplayPort 2.1 (o 2.1b) y un puerto HDMI 2.1 (o 2.1b)</PuertosConexion>
+    </tarjeta>
+</Tarjetas>

@@ -1,0 +1,25 @@
+<!--Proyectos de Desarrollo de Software-->
+
+<proyectos>
+    <proyecto>
+        <nombreProyecto>Tier</nombreProyecto>
+        <objetivos>ayudar a fomentar el correcto cuidado se las mascotas</objetivos>
+        <TecnologiasUtilizadas>java, MYSQL</TecnologiasUtilizadas>
+        <MiembrosEquipo>Lucia Ramos, Karen Mejia, Diego Quisque, Maria Jose Uyu</MiembrosEquipo>
+        <FechaEntrega>19/07/26</FechaEntrega>
+    </proyecto>
+    <proyecto>
+        <nombreProyecto>Moon burger</nombreProyecto>
+        <objetivos>Ser un restaurante con cosas creativas</objetivos>
+        <TecnologiasUtilizadas>java, MYSQL</TecnologiasUtilizadas>
+        <MiembrosEquipo>Lucia Ramos,  Maria Jose Uyu</MiembrosEquipo>
+        <FechaEntrega>5/10/26</FechaEntrega>
+    </proyecto>
+    <proyecto>
+        <nombreProyecto>good heal</nombreProyecto>
+        <objetivos>Ser un restaurante con cosas creativas</objetivos>
+        <TecnologiasUtilizadas>java, MYSQL</TecnologiasUtilizadas>
+        <MiembrosEquipo>Lucia Ramos,  Maria Jose Uyu</MiembrosEquipo>
+        <FechaEntrega>5/10/26</FechaEntrega>
+    </proyecto>
+</proyectos>
